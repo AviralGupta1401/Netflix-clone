@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url(images.jpg/bg.jpg);
+    height: 80vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size : max(1200px,100vw);
+    position : relative;
+}
+button{
+    padding: auto;
+}
+button .btn {
+    background-color: red;
+}
+button .btn-signin{
+    background-color: red;
+}
+.main .box{
+    height: 80vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    opacity: 0.64;
+    background-color: black;
+}
+
+.get-started {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.get-started:hover {
+  background-color: #f6121d;
+}
+.btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.input-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.input-group input {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  width: 300px;
+  border-radius: 4px;
+  opacity: 0.7;
+  background-color: black;
+  color: white;
+  position: relative;
+  z-index: 10;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    width: 60vw;
+    margin: auto;
+}
+nav img{
+    position: relative;
+    z-index: 10;
+    width: 114px;
+
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.hero{
+    height: calc(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 10;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    gap: 15px;
+   
+}
+.line
+{
+ background-color: rgb(221, 59, 59); 
+ height: 2px;  
+ width: 100%;
+     border: solid .25rem transparent;
+    border-top-left-radius: 50% 100%;
+    border-top-right-radius: 50% 100%;
+    border-bottom: none;
+
+}
+p{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: left;
+    margin:50px 120px;
+}
+ul{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        padding: 100px;
+          scrollbar-width: thin;
+      overflow-x: auto;
+
+}
+.preview-thumb{
+    
+    border: none;
+    color: white;
+    
+    margin: 0 20px;
+    cursor: pointer;
+    height: 279px;
+    width: 384px;
+   hover{
+        transform: scale(1.05);
+    }
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+li button{
+   
+     gap :20px;
+     scroll-behavior: smooth;
+     
+}
+h1{
+    color: white;
+    font-size: 2rem;
+    padding: 0px 118px;
+    margin-top: 20px;
+}
+.in{
+       background-color: rgb(11 25 68);
+    height: 194px;
+    width: 223px;
+    border-radius: 15px;
+}
+h2{
+    color: white;
+    padding: 10px;
+}
+h3{
+    color: white;
+    padding: 10px;
+}
+ .second {
+    display: flex;
+        padding: 25px;
+    gap: 10px;
+    height: 50px;
+    justify-content: space-evenly;
+}
+h3 {
+    color: white;
+    font-size: small;
+    font-weight: 400;
+}
+.new{
+    display: flex;
+    flex-direction: column;
+}
+.faq{
+       margin-left: 100px;
+    margin-bottom: 10px;
+    background-color: rgb(45, 45, 45);
+    width: 88%;
+    height: 58px;
+}
+.d{
+    color: white;
+    font-size: 1.2.rem;
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+}
+.hh{
+    font-size: large;
+    padding-left: 100px;
+}
+.gr{
+    display: grid;
+    grid-template-columns: 500px 500px 500px ;
+        padding-left: 100px;
+    
+}
+.gr h3{
+    color: white;
+    text-decoration: underline;
+    font-size: 12px;
+    text-align: left;
+    padding: 10px;
+    gap: 100px;
+
+}
