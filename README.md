@@ -1,1 +1,1 @@
-netflic clone
+netflix clone
